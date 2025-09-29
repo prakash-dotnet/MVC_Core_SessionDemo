@@ -1,0 +1,21 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Session Demo</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <nav style="background-color:yellow">
+            <a asp-controller="Demo" asp-action="Index">Home</a> |
+            <a asp-controller="Demo" asp-action="SetSession">Set Session</a> |
+            <a asp-controller="Demo" asp-action="GetSession">Get Session</a> |
+            <a asp-controller="Demo" asp-action="ClearSession">Clear Session</a>
+        </nav>
+    </header>
+    <main role="main" class="container">
+        @RenderBody()
+    </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Get Session";
+    var userName = Context.Session.GetString("UserName");
+    var userId = Context.Session.GetInt32("UserId");
+}
+
+<h2>Session Values</h2>
+
+@if (userName == null || userId == null)
+{
+    <p><b>No session found. Please <a asp-action="SetSession">set session</a> first.</b></p>
+}
+else
+{
+    <p>UserName: <b>@userName</b></p>
+    <p>UserId: <b>@userId</b></p>
+}
